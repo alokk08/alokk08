@@ -35,8 +35,8 @@ I specialize in creating intuitive Android applications, scalable backend servic
 
 ## 📫 Connect with Me
 
-- [Instagram](https://www.instagram.com/itz_moongazer/)
-- [LinkedIn](https://www.linkedin.com/in/alok-kumar-6a455a234)
+- [Instagram](https://www.instagram.com/i_alok.kumar/)
+- [LinkedIn](https://www.linkedin.com/in/alok-kumar-06205a398)
 
 ---
 
