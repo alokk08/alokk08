@@ -25,6 +25,8 @@ I specialize in creating intuitive Android applications, scalable backend servic
 
 - **School App:** Complete secure school application
 - **Chat App:** Secure and feature-rich chat application
+- **E-Commerce App:** Secure and feature-rich e-commerce application
+- **Interview App:** Secure and feature-rich interview application
 
 ## 👨‍🎓 About Me
 
